@@ -8,5 +8,6 @@ public class Class1Test {
 	@Test
 	public void Class1() {
 		Reporter.log("*************Hey Vaish************",true);
+		Reporter.log("*************Hey Vaish************",true);
 	}
  }
